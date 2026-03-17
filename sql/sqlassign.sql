@@ -1,0 +1,12 @@
+CREATE DATABASE testdb;
+USE testdb;
+CREATE TABLE student (
+    id INT PRIMARY KEY,
+    name VARCHAR(50),
+    department VARCHAR(50),
+    marks INT
+);
+select * from seller;
+select * from product;
+select * from adhar;
+drop database testdbadhar
